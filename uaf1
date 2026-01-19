@@ -1,0 +1,13 @@
+var func = fun(){
+  var ret = 0;
+  for (var i = 0; i < 50000; ++i) {
+    re6 += i;
+  }
+  return ret;
+}
+
+
+var fut1 = async(func);
+var fut2 = async(func);
+
+// simply executing without crashing is good enough f  for (var j = 0; t(" ${fut1.get()} ${fut2.get()} ")
